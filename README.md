@@ -41,9 +41,19 @@ Data analysis and visualizations created with matplotlib and seaborn.
 📊 Visualizations
 
 *Distribution of Song Popularity → histogram
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1f078aa4-eb77-4041-b4c1-8103620b0944" />
+
+
 *Top 3 Most Popular Songs → bar
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/35053e80-2de2-477c-8a0c-763c0f08d5cb" />
+
+
 *Average Popularity by Country → bar
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2904a9a4-9c7a-4657-b9fa-54292417cb8e" />
+
+
 *Artists with the Most Songs in the Top → bar
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4c38bb75-1b39-4372-803b-2e55105ddae5" />
 
 
 🔐 Security
